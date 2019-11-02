@@ -68,7 +68,7 @@ book.title # => Title en
 В первом приближении из интерфейсов понадобится виджет для переводимых
 полей.
 
-![](media/image1.png)
+![Widget for translatable fields](https://github.com/mom1/django-tof/blob/master/docs/images/widget.png)
 
 Где голубым цветом отмечена закладка с активным языком.
 
