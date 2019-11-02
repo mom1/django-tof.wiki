@@ -31,14 +31,14 @@ class Book(models.Model):
     title = models.CharField(_('Title'), max_length=250, default='', blank=True, null=False)
     active = models.BooleanField(_('active'), default=False)
     sort = models.IntegerField(_('sort'), default=0, blank=True, null=True)
-    book = Book.objects.create(title=“Title“)
+    book = Book.objects.create(title='Title')
 ~~~
 Далее поле title добавляется в таблицу переводимых полей
 TranslatableFields. Программно или через админ интерфейс:
 
 ~~~python
 fld = TranslatableFields.objects.create(
-    name=“title“,
+    name='title',
     content_type=ContentType.objects.get_for_model(Book),
 )
 ~~~
@@ -50,8 +50,8 @@ fld = TranslatableFields.objects.create(
 Translations.objects.create(
     content_object=book,
     field=fld,
-    lang=Language.objects.get(“en“),
-    value = “Title en“,
+    lang=Language.objects.get('en'),
+    value='en',
 )
 ~~~
 Далее при взаимодействие с моделью Book:
@@ -59,9 +59,9 @@ Translations.objects.create(
 ~~~python
 from django.utils.translation import activate
 
-activate(“en“)
+activate('en')
 book = Book.objects.first()
-book.title # => Title en
+book.title  # => Title en
 ~~~
 ### Прототипы интерфейсов
 
