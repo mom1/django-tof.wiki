@@ -19,5 +19,9 @@
 - [pep8-naming](https://github.com/PyCQA/pep8-naming)
 
 Для автоматического форматирования используем [yapf](https://github.com/google/yapf). (С дополнительными настройками в [Файле конфигурации](https://github.com/mom1/django-tof/blob/master/setup.cfg))
+
 Для сортировки импортов используем [isort](https://github.com/timothycrosley/isort) (С дополнительными настройками в [Файле конфигурации](https://github.com/mom1/django-tof/blob/master/setup.cfg))
+
 Для управления зависимостями используем [pipenv](https://github.com/pypa/pipenv)
+
+Для ведения задач используем функционал [GitHub Issues](https://github.com/mom1/django-tof/issues)
