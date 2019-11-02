@@ -25,3 +25,5 @@
 Для управления зависимостями используем [pipenv](https://github.com/pypa/pipenv)
 
 Для ведения задач используем функционал [GitHub Issues](https://github.com/mom1/django-tof/issues)
+
+Для оптимизации орм запросов используем [django-debug-toolbar](https://github.com/jazzband/django-debug-toolbar)
