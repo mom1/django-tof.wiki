@@ -22,7 +22,7 @@
 
 Для сортировки импортов используем [isort](https://github.com/timothycrosley/isort) (С дополнительными настройками в [Файле конфигурации](https://github.com/mom1/django-tof/blob/master/setup.cfg))
 
-Для управления зависимостями используем [pipenv](https://github.com/pypa/pipenv)
+Для управления зависимостями используем [poetry](https://poetry.eustace.io/docs/#installation)
 
 Для ведения задач используем функционал [GitHub Issues](https://github.com/mom1/django-tof/issues)
 
