@@ -14,7 +14,6 @@
 - [flake8-commas](https://github.com/PyCQA/flake8-commas/)
 - [flake8-comprehensions](https://github.com/adamchainz/flake8-comprehensions)
 - [flake8-eradicate](https://github.com/sobolevn/flake8-eradicate)
-- [flake8-isort](https://github.com/gforcada/flake8-isort)
 - [flake8-quotes](https://github.com/zheller/flake8-quotes/)
 - [pep8-naming](https://github.com/PyCQA/pep8-naming)
 
